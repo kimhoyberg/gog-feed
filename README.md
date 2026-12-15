@@ -22,7 +22,7 @@ Framer CMS (viborg-caravancenter.dk/data-eksport)
 
 ## Hvad GoG henter
 
-GoG henter én fil: `public/feed.xml` — tilgængelig via GitHub Pages på det domæne der er konfigureret i `CNAME`.
+GoG henter én fil: `public/feed.xml` — tilgængelig via GitHub Pages på det domæne der er konfigureret i `public/CNAME`.
 
 ## ⚠️ Kritisk: Framer-feltrækkefølge må aldrig ændres
 
